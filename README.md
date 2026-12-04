@@ -207,6 +207,8 @@ flowchart TB
     API <--> DB
 ```
 
+
+
 ### Diagrama de Classes
 
 ```mermaid
