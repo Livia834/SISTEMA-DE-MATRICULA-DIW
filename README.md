@@ -62,7 +62,7 @@
 ---
 
 ## 🔗 Links Úteis
-* 🌐 **Demo Online:** [Acesse a Aplicação Web](<link-da-demo-web>)
+* 🌐 **Demo Online (ainda não foi postado na web):** [Acesse a Aplicação Web](<link-da-demo-web>)
   > 💻 **Descrição:** Link para a aplicação em ambiente de produção (hospedada em servidor estático, como GitHub Pages, Vercel ou Netlify).
 * 📖 **Documentação:** [Supabase Docs](https://supabase.com/docs)
   > 📚 **Descrição:** Documentação oficial do Supabase para autenticação, banco PostgreSQL e funções/políticas.
