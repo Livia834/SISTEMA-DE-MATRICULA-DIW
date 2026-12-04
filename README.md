@@ -170,6 +170,42 @@ flowchart LR
 
 ## 📐 Projeto Estrutural
 
+### Diagrama de Arquitetura
+
+flowchart TB
+    subgraph Browser["Navegador (Front-end — HTML5, CSS3, Bootstrap 5, JS ES6+)"]
+        Pages["index.html e dashboard.html"]
+        AuthMod["js/auth.js\n(Login, sessão e perfil)"]
+        Models["js/models/*\n(Perfil, Curso, Disciplina,\nPeriodoMatricula, Matricula,\nNotificacaoCobranca)"]
+        AlunoMod["js/aluno.js\n(Matrícula 4/2, cancelamento,\nboleto PDF)"]
+        ProfMod["js/professor.js\n(Turmas e alunos inscritos)"]
+        SecMod["js/secretaria.js\n(CRUD, períodos, turmas,\ncobranças e baixa)"]
+        Client["js/supabaseClient.js\n(Cliente Supabase JS)"]
+    end
+
+    subgraph Supabase["Supabase (BaaS)"]
+        Auth["Supabase Auth\n(E-mail e senha)"]
+        API["PostgREST / RPC\n(Políticas RLS e regras)"]
+        DB[("PostgreSQL\nperfis, cursos, disciplinas,\nmatriculas, periodos_matricula,\nnotificacoes_cobranca")]
+    end
+
+    Pages --> AuthMod
+    Pages --> AlunoMod
+    Pages --> ProfMod
+    Pages --> SecMod
+    AuthMod --> Models
+    AlunoMod --> Models
+    ProfMod --> Models
+    SecMod --> Models
+    AuthMod --> Client
+    AlunoMod --> Client
+    ProfMod --> Client
+    SecMod --> Client
+
+    Client <-->|"Autenticação e sessão"| Auth
+    Client <-->|"Leitura, escrita e validações"| API
+    API <--> DB
+
 ### Diagrama de Classes
 
 ```mermaid
