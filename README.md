@@ -389,9 +389,9 @@ Para melhor visualização, as telas principais do **UniSys Matrículas** estão
 | <img width="1246" height="910" alt="image" src="https://github.com/user-attachments/assets/09c3f8c1-ccab-4064-9b97-c4f28e43da1a" />
  |<img width="1264" height="653" alt="image" src="https://github.com/user-attachments/assets/1708cf04-08e5-4058-b6fc-06228674ad5e" />
  |
-| **Painel do Docente — Diário de Turmas** | |
+| **Painel do Docente — Diário de Turmas** | 
 | <img width="1258" height="612" alt="image" src="https://github.com/user-attachments/assets/100f6b42-e307-4e30-b70e-c35f5ab7a80f" />
- | |
+ | 
 
 ---
 
