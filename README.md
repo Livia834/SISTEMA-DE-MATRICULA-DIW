@@ -707,7 +707,6 @@ Liste aqui links para documentação técnica, referências de bibliotecas compl
 * 📖 **Framework (Back-end):** [Documentação Oficial do **Spring Boot**](https://docs.spring.io/spring-boot/docs/current/reference/html/)
 * 📖 **Containerização:** [Documentação de Referência do **Docker**](https://docs.docker.com/)
 * 📖 **Guia de Estilo:** [**Conventional Commits** (Padrão de Mensagens)](https://www.conventionalcommits.org/en/v1.0.0/)
-* 📖 **Documentação Interna:** [Design System do Projeto](./docs/design-system.md)
 
 ---
 
