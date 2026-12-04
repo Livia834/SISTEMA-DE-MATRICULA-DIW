@@ -151,18 +151,6 @@ As seguintes ferramentas, frameworks e bibliotecas foram utilizados na construç
 * **ORM / Query Builder:** Supabase JS Client (`@supabase/supabase-js`)
 * **Autenticação:** Supabase Auth (e-mail e senha com sessão autenticada)
 
-### 📱 Mobile (Opcional)
-
-* **Framework:** [Ex: React Native, Flutter, Kotlin Multiplatform]
-* **Ferramentas:** [Ex: Expo, Android Studio, Xcode]
-
-### ⚙️ Infraestrutura & DevOps
-
-* **Containerização:** [Ex: Docker, Docker Compose]
-* **Orquestração:** [Ex: Kubernetes (K8s)]
-* **Cloud:** Supabase Cloud (PostgreSQL & Auth) e hospedagem web estática (Vercel / Netlify / GitHub Pages)
-* **CI/CD:** [Ex: GitHub Actions, Jenkins, SonarQube]
-
 ---
 
 ## 🏗 Arquitetura
