@@ -6,7 +6,8 @@
 
 > [!NOTE]
 > Sistema web de matrículas universitárias integrado ao Supabase para gestão acadêmica, seleção de disciplinas (4 obrigatórias e 2 optativas), controle de turmas (mínimo de 3 e máximo de 60 alunos), períodos letivos e notificações de cobrança com boleto em PDF. **Centraliza o fluxo entre secretaria, alunos e professores com persistência em tempo real.**  
-> Crie uma **logo** para o projeto que represente a aplicação em questão.
+> <img width="415" height="205" alt="{AD8ABA92-3387-4702-876E-553B971F0F13}" src="https://github.com/user-attachments/assets/f6c831f8-80a6-477a-a8e1-c981f26ff6b6" />
+
 
 <table>
   <tr>
