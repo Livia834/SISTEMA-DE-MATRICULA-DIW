@@ -115,9 +115,6 @@ Com o sistema, a secretaria mantém cursos, disciplinas, professores e alunos, a
   * `aluno3@universidade.edu.br` / `Beatriz#2026`
   * `aluno4@universidade.edu.br` / `Gabriel#2026`
 
-> [!NOTE]
-> Esta seção segue boas práticas de documentação profissional e deve ser ajustada conforme o tipo e o objetivo do seu projeto.
-
 ---
 
 ## ✨ Funcionalidades Principais
