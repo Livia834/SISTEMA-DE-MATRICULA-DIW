@@ -380,18 +380,15 @@ Para melhor visualização, as telas principais do **UniSys Matrículas** estão
 | :---: | :---: |
 | **Tela de Login e Acesso por Perfil (`index.html`)** | **Portal de Matrícula do Aluno** |
 | <img width="1024" height="482" alt="image" src="https://github.com/user-attachments/assets/586c60d4-0678-45be-a769-aefd80a3312b" />
- | <img width="1247" height="909" alt="image" src="https://github.com/user-attachments/assets/21ce775e-802a-40f4-84d5-f416a048bbc7" />
-| **Secretaria — Currículo e Situação das Disciplinas** | **Secretaria — Matrículas Recebidas** |
+| <img width="1247" height="909" alt="image" src="https://github.com/user-attachments/assets/21ce775e-802a-40f4-84d5-f416a048bbc7" />
+|**Secretaria — Currículo e Situação das Disciplinas** | **Secretaria — Matrículas Recebidas** |
 | <img width="1266" height="915" alt="image" src="https://github.com/user-attachments/assets/d9f67927-fad3-4b91-96f4-709fb8e6f1fc" />
 | <img width="1254" height="626" alt="image" src="https://github.com/user-attachments/assets/0f5ef1e5-676a-4050-ae35-b453958b9efb" />
-|
 | **Secretaria — Corpo Docente e Discente** | **Secretaria — Cobranças & Faturamento** |
 | <img width="1246" height="910" alt="image" src="https://github.com/user-attachments/assets/09c3f8c1-ccab-4064-9b97-c4f28e43da1a" />
- |<img width="1264" height="653" alt="image" src="https://github.com/user-attachments/assets/1708cf04-08e5-4058-b6fc-06228674ad5e" />
- |
+|<img width="1264" height="653" alt="image" src="https://github.com/user-attachments/assets/1708cf04-08e5-4058-b6fc-06228674ad5e" />
 | **Painel do Docente — Diário de Turmas** | 
-| <img width="1258" height="612" alt="image" src="https://github.com/user-attachments/assets/100f6b42-e307-4e30-b70e-c35f5ab7a80f" />
- | 
+<img width="1258" height="612" alt="image" src="https://github.com/user-attachments/assets/100f6b42-e307-4e30-b70e-c35f5ab7a80f" />| 
 
 ---
 
