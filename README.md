@@ -716,7 +716,7 @@ Liste os principais contribuidores. Você pode usar links para seus perfis.
 
 | 👤 Nome | 🖼️ Foto | :octocat: GitHub | 💼 LinkedIn | 📤 Gmail |
 |---------|----------|-----------------|-------------|-----------|
-| Livia Duarte Silva | <div align="center"><img alt="image" src="https://github.com/user-attachments/assets/9973ca55-6298-4c98-bddc-948f47f28809" width="45px" height="45px"></div> | <div align="center"><a href="https://github.com/Livia834"><img src="https://joaopauloaramuni.github.io/image/github6.png" width="50px" height="50px"></a></div> | <div align="center"><a href="www.linkedin.com/in/livia-silva-3525232b6"><img src="https://joaopauloaramuni.github.io/image/linkedin2.png" width="50px" height="50px"></a></div> | <div align="center"><a href="mailto:liviadsilva2007@gmail.com"><img src="https://joaopauloaramuni.github.io/image/gmail3.png" width="50px" height="50px"></a></div> |
+| Livia Duarte Silva | <div align="center"><img alt="image" src="https://github.com/user-attachments/assets/9973ca55-6298-4c98-bddc-948f47f28809" width="70px" height="70px"></div> | <div align="center"><a href="https://github.com/Livia834"><img src="https://joaopauloaramuni.github.io/image/github6.png" width="50px" height="50px"></a></div> | <div align="center"><a href="www.linkedin.com/in/livia-silva-3525232b6"><img src="https://joaopauloaramuni.github.io/image/linkedin2.png" width="50px" height="50px"></a></div> | <div align="center"><a href="mailto:liviadsilva2007@gmail.com"><img src="https://joaopauloaramuni.github.io/image/gmail3.png" width="50px" height="50px"></a></div> |
 
 ---
 
