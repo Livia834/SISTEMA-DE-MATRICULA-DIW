@@ -171,22 +171,22 @@ flowchart LR
 ## 📐 Projeto Estrutural
 
 ### Diagrama de Arquitetura
-
+```mermaid
 flowchart TB
     subgraph Browser["Navegador (Front-end — HTML5, CSS3, Bootstrap 5, JS ES6+)"]
         Pages["index.html e dashboard.html"]
-        AuthMod["js/auth.js\n(Login, sessão e perfil)"]
-        Models["js/models/*\n(Perfil, Curso, Disciplina,\nPeriodoMatricula, Matricula,\nNotificacaoCobranca)"]
-        AlunoMod["js/aluno.js\n(Matrícula 4/2, cancelamento,\nboleto PDF)"]
-        ProfMod["js/professor.js\n(Turmas e alunos inscritos)"]
-        SecMod["js/secretaria.js\n(CRUD, períodos, turmas,\ncobranças e baixa)"]
-        Client["js/supabaseClient.js\n(Cliente Supabase JS)"]
+        AuthMod["js/auth.js<br/>(Login, sessão e perfil)"]
+        Models["js/models/*<br/>(Perfil, Curso, Disciplina,<br/>PeriodoMatricula, Matricula,<br/>NotificacaoCobranca)"]
+        AlunoMod["js/aluno.js<br/>(Matrícula 4/2, cancelamento,<br/>boleto PDF)"]
+        ProfMod["js/professor.js<br/>(Turmas e alunos inscritos)"]
+        SecMod["js/secretaria.js<br/>(CRUD, períodos, turmas,<br/>cobranças e baixa)"]
+        Client["js/supabaseClient.js<br/>(Cliente Supabase JS)"]
     end
 
     subgraph Supabase["Supabase (BaaS)"]
-        Auth["Supabase Auth\n(E-mail e senha)"]
-        API["PostgREST / RPC\n(Políticas RLS e regras)"]
-        DB[("PostgreSQL\nperfis, cursos, disciplinas,\nmatriculas, periodos_matricula,\nnotificacoes_cobranca")]
+        Auth["Supabase Auth<br/>(E-mail e senha)"]
+        API["PostgREST / RPC<br/>(Políticas RLS e regras)"]
+        DB[("PostgreSQL<br/>perfis, cursos, disciplinas,<br/>matriculas, periodos_matricula,<br/>notificacoes_cobranca")]
     end
 
     Pages --> AuthMod
@@ -205,6 +205,7 @@ flowchart TB
     Client <-->|"Autenticação e sessão"| Auth
     Client <-->|"Leitura, escrita e validações"| API
     API <--> DB
+```
 
 ### Diagrama de Classes
 
